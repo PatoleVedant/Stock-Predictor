@@ -1,0 +1,32 @@
+body{
+    margin: 0;
+    padding: 0;
+}
+.container{
+ display: flex;
+ flex-direction: column;
+   justify-content: center;
+   align-items: center;
+   
+     
+
+}
+#stk-pred{
+    display: flex;
+    justify-content: center;
+    background-color: aquamarine;
+    min-width: 100vw;
+
+}
+.logo-container{
+   background-color: aquamarine;
+   width: 100vw;
+   display: flex;
+   justify-content: center;
+   align-items: center;
+
+   
+}
+.logo-container img {
+    height: 300px;
+}
